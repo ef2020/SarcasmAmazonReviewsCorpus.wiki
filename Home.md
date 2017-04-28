@@ -20,19 +20,14 @@ For each review we provide information about the product, for which this review 
 
 Downloadables:
 
-Sarcasm corpus (.rar file)
-
-Files included into the Sarcasm corpus archive file:
 * Ironic (.rar archive): this directory contains all the ironic Amazon product reviews that were submitted on Step 1 of the corpus collection procedure and confirmed as ironic on Step 2 by both majority voting and label quality control algorithm;
 * Regular (.rar archive): this directory contains all the regular Amazon product reviews that were submitted on Step 1 of the corpus collection procedure and confirmed as regular on Step 2 by both majority voting and label quality control algorithm;
 * file_pairing.txt: this file lists the pairs of ironic-regular Amazon reviews as well as unpaired ironic and regular reviews. This file has 817 lines that start with either PAIRS, IRONIC, REGULAR (all elements in the lines are tab delimited):
-   * * PAIRS: <file_name1> (ironic) <file_name2> (regular)
+   * PAIRS: <file_name1> (ironic) <file_name2> (regular)
 such lines list pairs of ironic-regular Amazon reviews pairs submitted for the same product on Step 1;
-   * * IRONIC: <file_name> 
+   * IRONIC: <file_name> 
 such lines list ironic Amazon reviews whose regular counterpart submitted for the same product on Step 1 were not supported as being regular on Step 2;
-   * * REGULAR: <file_name> 
+   * REGULAR: <file_name> 
 such lines list regular Amazon reviews whose ironic counterpart submitted for the same product on Step 1 were not supported as being regular on Step 2;
-
 The file has 331 PAIR lines, 106 IRONIC lines, and 486 REGULAR lines.
-* sarcasm_lines.txt: this file contains text utterances that were submitted on Step 1 for every ironic review as the utterances containing irony. These utterances can be short (one sentence) or as long as the whole review.
 * file_labels.xls: this file contains information on the initial star assignment for the reviews as well as the labels and stars assigned to the review texts on Step 2 of the corpus collection procedure.
